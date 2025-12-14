@@ -1,0 +1,54 @@
+{
+  "productId": "2",
+  "productName": "Bora Corner Duplicate",
+  "color": "red",
+  "options": {
+    "opt1": false,
+    "opt2": false,
+    "opt3": false,
+    "corner": false
+  },
+  "quantities": {
+    "opt1": 1,
+    "opt2": 1,
+    "opt3": 1,
+    "corner": 1
+  },
+  "totalPrice": 1860,
+  "customerInfo": {
+    "name": "dadasdas",
+    "email": "sadasdasda@sdasdadasdas.da",
+    "phone": "324242",
+    "address": "sadasdasda@sdasda dasdas.da",
+    "taxNumber": "1233242"
+  },
+  "date": "2025-03-28T09:34:59.814Z"
+}
+
+{
+  "productId": "2",
+  "productName": "Bora Corner Duplicate",
+  "color": "silver",
+  "options": {
+    "opt1": true,
+    "opt2": true,
+    "opt3": true,
+    "corner": true
+  },
+  "quantities": {
+    "opt1": 1,
+    "opt2": 1,
+    "opt3": 1,
+    "corner": 1
+  },
+  "totalPrice": 3870,
+  "customerInfo": {
+    "name": "king ",
+    "email": "king@kink.sada",
+    "phone": "kink12312",
+    "address": "kink",
+    "taxNumber": "kink"
+  },
+  "date": "2025-03-28T09:35:44.333Z"
+}
+

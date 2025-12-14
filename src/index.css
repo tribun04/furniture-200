@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Add this in your CSS file to ensure smooth hover transitions */
+*{
+  
+    font-family: 'Poppins', sans-serif;
+  
+
+}
+#root{
+  overflow-y: hidden;
+}
+
+.Container{
+    max-width: 1200px;
+    margin: auto ;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.floating-shape4 {
+  @apply animate-slow-spin h-[75px] w-[75px] bg-[#7a2123] z-[2] absolute top-[-10%] left-[-10%] rounded-[10px];
+  z-index: 0;
+}
+
+.floating-shape {
+  animation: spin 5s infinite linear; /* Adjust the duration (5s) for faster or slower spinning */
+  height: 75px;
+  width: 75px;
+  background-color: #7a2123;
+  z-index: 2;
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  border-radius: 10px;
+} 
+@keyframes spin2 {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.floating-shape2 {
+  animation: spin2 5s infinite linear; /* Adjust the duration (5s) for faster or slower spinning */
+  height: 75px;
+  width: 75px;
+  background-color: #7a2123;
+  z-index: -1;
+  position: absolute;
+  bottom: 40%;
+  right: -10%;
+  border-radius: 10px;
+} 
+.MainContainer{
+    max-width: 1700px;
+    margin: auto ;
+}
+.custom-grid {
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr ;
+  }
+  .MainContainer12{
+    max-width: 1200px;
+    margin: auto;
+}
+.MainContainer1{
+  max-width: 1700px;
+}
+.MainContainer2{
+  max-width: 800px;
+}
+
+/* CSS for zoom effect */
+.zoomed img {
+  transform: scale(2); /* Zoom level */
+  transition: transform 0.5s ease;
+}
+.outline-text {
+  font-weight: bold;
+  font-size: 5rem;
+  color: transparent;
+  -webkit-text-stroke: 5px black; /* 1px black stroke */
+  color: transparent;  /* Text fill color */
+}
+.w{
+  width: 265px;
+}
+.h {
+  height: 450px;
+}        .loading-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+.scene {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin-bottom: 30px;
+}
+.part {
+  position: absolute;
+  background-color: #7a2123;
+  transition: transform 1s ease-in-out, opacity 0.8s ease-in-out;
+  border-radius: 5px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+.leg {
+  width: 20px;
+  height: 100px;
+  bottom: 0;
+  opacity: 0;
+}
+.leg1 { left: 40px; animation: appear 1s 0.5s forwards; }
+.leg2 { right: 40px; animation: appear 1s 0.7s forwards; }
+.seat {
+  width: 140px;
+  height: 20px;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  animation: expand 1s 1s forwards;
+}
+.backrest {
+  width: 120px;
+  height: 80px;
+  left: 50%;
+  bottom: 120px;
+  transform: translateX(-50%) translateY(20px);
+  opacity: 0;
+  animation: rise 1s 1.5s forwards;
+}
+.thank-you {
+  font-size: 28px;
+  font-weight: bold;
+  color: #7a2123;
+  opacity: 0;
+  animation: bounceIn 1s 2.5s forwards;
+}
+.deepseek-logo {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #7a2123;
+  opacity: 0;
+  animation: fadeIn 1s 3s forwards;
+}
+.deepseek-logo span {
+  color: #7a2123;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes expand {
+  from { transform: translateX(-50%) scale(0); }
+  to { transform: translateX(-50%) scale(1); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.3); }
+  50% { opacity: 1; transform: scale(1.1); }
+  100% { transform: scale(1); }
+}.parent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr ); /* 2 columns by default */
+  grid-template-rows: repeat(1, 1fr); /* 2 rows by default */
+  grid-column-gap: 5px;
+  grid-row-gap: 5px;
+  width: 100%; /* Full width of the parent container */
+  max-width: 1600px; /* Maximum width to prevent it from getting too large */
+  height: 600px; /* Height adjusts based on content */
+  aspect-ratio: 1 / 1; /* Maintain a square aspect ratio */
+  margin: 0 auto; /* Center the grid */
+}
+
+.div1 { grid-area: 1 / 1 / 3 / 2;  }
+.div2 { grid-area: 1 / 2 / 2 / 3;  }
+.div3 { grid-area: 2 / 2 / 3 / 3;  }
+
+/* Responsive adjustments for phones */
+@media (max-width: 480px) {
+  .parent {
+    grid-template-columns: 1fr; /* Single column for phones */
+    grid-template-rows: repeat(3, 1fr); /* 3 rows for phones */
+    max-width: 90%; /* Full width on phones */
+  }
+
+  .div1 { grid-area: 1 / 1 / 2 / 2; } /* First row */
+  .div2 { grid-area: 2 / 1 / 3 / 2; } /* Second row */
+  .div3 { grid-area: 3 / 1 / 4 / 2; } /* Third row */
+} 
+.hover-move-left {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.hover-move-left:hover {
+  transform: translateX(8px);
+}
+
+.hover-move-left .arrow {
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.hover-move-left:hover .arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+.w1{
+  width: 600px;
+}
+@media only screen and (max-width: 600px) {
+  .w1{
+    width: auto !important;
+  }
+
+  
+}

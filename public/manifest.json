@@ -1,0 +1,30 @@
+{
+  "short_name": "React App",
+  "name": "Bomore App",
+  "description": "Furniture Bomore",
+
+  "icons": [
+    {
+      "src": "cropped-Color-Icon.png",
+      "sizes": " 16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "corpped-Color-Icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "cropped-Color-Icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en"
+}
